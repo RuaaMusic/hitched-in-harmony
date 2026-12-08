@@ -210,6 +210,7 @@
       .field input:focus, .field select:focus, .field textarea:focus { outline: 2px solid var(--blush); border-color: var(--gold); }
       .full { margin-bottom: 1.2rem; }
       form.inq .btn { border: none; cursor: pointer; width: 100%; font-family: var(--sans); }
+      .reg-note { text-align: center; font-size: .9rem; color: var(--ink-soft); margin: 1rem 0 0; }
       .form-note { text-align: center; color: var(--ink-soft); font-size: .92rem; margin: 1rem 0 0; }
       .form-note a { font-weight: 400; }
 
@@ -283,6 +284,7 @@
         <nav aria-label="Main">
           <a href="#home">Home</a>
           <a href="#services">Services</a>
+          <a href="#register">Register</a>
           <a href="#gallery">Gallery</a>
           <a href="#about">About</a>
           <a href="assets/vendor-application.pdf" download="Hitched-in-Harmony-Vendor-Application.pdf">Vendor Application</a>
@@ -361,6 +363,7 @@
             <div class="price">
               <div class="amt">$200</div>
               <div class="per">per student · payable at registration</div>
+              <a class="btn btn-gold" href="#register" style="display:inline-block;margin-top:1rem;padding:.7rem 1.6rem">Register</a>
             </div>
           </article>
         </div>
@@ -373,6 +376,59 @@
           <p>Are you a wedding vendor who shares our standard for beautiful, on-time, on-tempo celebrations? Download our fillable Vendor Application &amp; Service Vetting Form, complete it, and return it to us — it's the first step in our background and service review for trusted partners.</p>
           <a class="btn btn-gold" href="assets/vendor-application.pdf" download="Hitched-in-Harmony-Vendor-Application.pdf">Download Vendor Application (PDF)</a>
         </div>
+      </section>
+
+      <section id="register" class="wrap">
+        <div class="sec-head">
+          <p class="over">Planner Training Classes</p>
+          <h2>Register for the next class</h2>
+          <p>Our three-day Wedding Planning &amp; Event Planning Class, facilitated by owners Robert and Lynn Rodriguez. $200 per student, payable at registration — including your student book, refreshments, and Certificate of Completion. The first class runs in January 2027 in the Fredericksburg area; reserve your seat now and tell us which dates suit you best.</p>
+          <div class="rule"><span>◆</span></div>
+        </div>
+
+        <form class="inq" id="regForm">
+          <div class="frow">
+            <div class="field">
+              <label for="r-name">Full name</label>
+              <input id="r-name" name="name" type="text" autocomplete="name" placeholder="Your full name" />
+            </div>
+            <div class="field">
+              <label for="r-email">Email</label>
+              <input id="r-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" />
+            </div>
+          </div>
+          <div class="frow">
+            <div class="field">
+              <label for="r-phone">Phone</label>
+              <input id="r-phone" name="phone" type="tel" autocomplete="tel" placeholder="(555) 555-5555" />
+            </div>
+            <div class="field">
+              <label for="r-seats">Seats</label>
+              <select id="r-seats" name="seats">
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+              </select>
+            </div>
+          </div>
+          <div class="field full">
+            <label for="r-dates">Preferred class dates</label>
+            <select id="r-dates" name="dates">
+              <option>First available class</option>
+              <option>Mon–Wed, January 4–6, 2027 (tentative)</option>
+              <option>Mon–Wed, January 11–13, 2027 (tentative)</option>
+              <option>Mon–Wed, January 18–20, 2027 (tentative)</option>
+              <option>Mon–Wed, January 25–27, 2027 (tentative)</option>
+            </select>
+          </div>
+          <div class="field full">
+            <label for="r-msg">Anything we should know?</label>
+            <textarea id="r-msg" name="message" placeholder="Experience, questions, accessibility needs — anything that helps us prepare for you."></textarea>
+          </div>
+          <button class="btn btn-gold" type="submit">Reserve My Seat</button>
+          <p class="reg-note">Payment is due at registration. Reserve your seat here and we will email your secure payment link to complete your registration.</p>
+        </form>
       </section>
 
       <section id="gallery" class="wrap">
@@ -582,6 +638,26 @@
           v('f-msg')
         ];
         var subject = 'Wedding inquiry — ' + (v('f-names') || 'Hitched in Harmony');
+        window.location.href = 'mailto:canalesmusicmanagementgroup@gmail.com'
+          + '?subject=' + encodeURIComponent(subject)
+          + '&body=' + encodeURIComponent(lines.join('\n'));
+      });
+
+      document.getElementById('regForm').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var v = function (id) { return document.getElementById(id).value.trim(); };
+        var seats = parseInt(v('r-seats'), 10) || 1;
+        var lines = [
+          'Name: ' + v('r-name'),
+          'Email: ' + v('r-email'),
+          'Phone: ' + v('r-phone'),
+          'Seats: ' + seats,
+          'Total due at registration: $' + (seats * 200),
+          'Preferred class dates: ' + v('r-dates'),
+          '',
+          v('r-msg')
+        ];
+        var subject = 'Class registration — ' + (v('r-name') || 'Hitched in Harmony');
         window.location.href = 'mailto:canalesmusicmanagementgroup@gmail.com'
           + '?subject=' + encodeURIComponent(subject)
           + '&body=' + encodeURIComponent(lines.join('\n'));
