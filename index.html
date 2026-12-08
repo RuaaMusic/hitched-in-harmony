@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <link rel="icon" href="data:," />
+    <title>Hitched in Harmony — Wedding &amp; Event Services</title>
+    <meta name="description" content="Hitched in Harmony — full-service wedding planning, photography, catering, entertainment and more in Fredericksburg, Virginia. A Canales Music Management Group brand." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <style>
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2.25rem; }
+      body { padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)); }
+
+      :root {
+        --white: #ffffff;
+        --ink: #33302b;
+        --ink-soft: #6f6a61;
+        --gold: #a98548;
+        --gold-deep: #8a6a35;
+        --blush: #e9c4c0;
+        --blush-soft: #faf1ef;
+        --line: #ece5da;
+        --serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+        --sans: "Jost", "Century Gothic", Futura, sans-serif;
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--white);
+        color: var(--ink);
+        font-family: var(--sans);
+        font-weight: 300;
+        font-size: 1.05rem;
+        line-height: 1.65;
+      }
+      img { display: block; max-width: 100%; }
+      a { color: var(--gold-deep); }
+
+      /* ---------- Header ---------- */
+      header {
+        position: sticky; top: 0; z-index: 50;
+        background: rgba(255,255,255,.96);
+        backdrop-filter: blur(6px);
+        border-bottom: 1px solid var(--line);
+      }
+      .header-in {
+        max-width: 1200px; margin: 0 auto; padding: .7rem 1.25rem;
+        display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+      }
+      .brand { text-decoration: none; color: var(--ink); line-height: 1.1; display: flex; align-items: center; gap: .8rem; }
+      .brand img.mark { height: 54px; width: auto; }
+      .brand .name sup { font-size: .5em; color: var(--gold); letter-spacing: 0; }
+      .brand .name {
+        font-family: var(--serif); font-weight: 600; font-size: 1.65rem; letter-spacing: .01em;
+      }
+      .brand .name em { color: var(--gold); font-style: italic; }
+      .brand .sub {
+        display: block; font-size: .68rem; letter-spacing: .32em; text-transform: uppercase; color: var(--ink-soft); margin-top: .15rem;
+      }
+      nav { display: flex; flex-wrap: wrap; gap: .25rem; }
+      nav a {
+        display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0 .8rem;
+        text-decoration: none; color: var(--ink); font-size: .86rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 400;
+      }
+      nav a:hover { color: var(--gold-deep); }
+      nav a.cta {
+        border: 1px solid var(--gold); color: var(--gold-deep); border-radius: 999px; padding: 0 1.15rem; margin-left: .4rem;
+      }
+      nav a.cta:hover { background: var(--blush-soft); }
+
+      /* ---------- Hero ---------- */
+      .hero { position: relative; }
+      .hero img { width: 100%; height: min(78vh, 640px); object-fit: cover; object-position: center 38%; }
+      .hero-veil {
+        position: absolute; inset: 0;
+        background: linear-gradient(to top, rgba(30,24,16,.52) 0%, rgba(30,24,16,.10) 45%, rgba(30,24,16,0) 70%);
+        display: flex; align-items: flex-end; justify-content: center;
+      }
+      .hero-text { text-align: center; padding: 2rem 1.25rem 2.6rem; max-width: 820px; }
+      .hero-text .over {
+        color: #f3e3c8; letter-spacing: .34em; text-transform: uppercase; font-size: .78rem; font-weight: 500; margin: 0 0 .6rem;
+      }
+      .hero-text h1 {
+        font-family: var(--serif); font-weight: 500; color: #fff;
+        font-size: clamp(2.6rem, 7vw, 4.6rem); line-height: 1.05; margin: 0 0 1rem;
+      }
+      .hero-text h1 em { font-style: italic; color: #f6d9d4; }
+      .hero-text p { color: #fdf6ec; margin: 0 auto 1.6rem; max-width: 560px; font-size: 1.08rem; }
+      .btn {
+        display: inline-flex; align-items: center; justify-content: center; min-height: 3rem;
+        padding: .7rem 2rem; border-radius: 999px; text-decoration: none;
+        font-size: .9rem; letter-spacing: .16em; text-transform: uppercase; font-weight: 500;
+      }
+      .btn-gold { background: var(--gold); color: #fff; }
+      .btn-gold:hover { background: var(--gold-deep); color: #fff; }
+      .btn-outline { border: 1px solid var(--gold); color: var(--gold-deep); background: #fff; }
+      .btn-outline:hover { background: var(--blush-soft); }
+
+      /* ---------- Layout ---------- */
+      .wrap { max-width: 1200px; margin: 0 auto; padding: 0 1.25rem; }
+      section { padding: 4.5rem 0 1rem; }
+      .sec-head { text-align: center; max-width: 720px; margin: 0 auto 2.6rem; }
+      .sec-head .over {
+        color: var(--gold); letter-spacing: .32em; text-transform: uppercase; font-size: .76rem; font-weight: 500; margin: 0 0 .5rem;
+      }
+      .sec-head h2 {
+        font-family: var(--serif); font-weight: 500; font-size: clamp(2rem, 4.5vw, 3rem); line-height: 1.12; margin: 0 0 .8rem;
+      }
+      .sec-head p { color: var(--ink-soft); margin: 0; }
+      .rule { display: flex; align-items: center; justify-content: center; gap: .7rem; margin: 1.1rem auto 0; }
+      .rule::before, .rule::after { content: ""; height: 1px; width: 56px; background: var(--blush); }
+      .rule span { color: var(--gold); font-size: .8rem; }
+
+      /* ---------- Intro ---------- */
+      .intro { padding-top: 3.6rem; text-align: center; }
+      .intro p.lede {
+        font-family: var(--serif); font-size: clamp(1.35rem, 3vw, 1.8rem); font-weight: 500;
+        line-height: 1.45; max-width: 860px; margin: 0 auto; color: var(--ink);
+      }
+      .intro p.lede em { color: var(--gold-deep); }
+      .intro p.sub { color: var(--ink-soft); max-width: 640px; margin: 1.2rem auto 0; }
+
+      /* ---------- Signature moments ---------- */
+      .duo { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem; margin-top: 3rem; }
+      figure.shot { margin: 0; }
+      figure.shot img { width: 100%; height: 100%; object-fit: cover; border-radius: 4px; }
+      figure.shot figcaption {
+        font-family: var(--serif); font-style: italic; font-size: 1.12rem; color: var(--ink-soft);
+        text-align: center; padding-top: .7rem;
+      }
+      .duo figure.shot img { aspect-ratio: 4 / 3; }
+
+      /* ---------- Services ---------- */
+      .svc-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.3rem; }
+      .svc {
+        border: 1px solid var(--line); border-radius: 6px; padding: 1.7rem 1.6rem 1.5rem; background: #fff;
+      }
+      .svc .num {
+        font-family: var(--serif); font-style: italic; font-size: 1.5rem; color: var(--blush); line-height: 1;
+      }
+      .svc h3 {
+        font-family: var(--serif); font-weight: 600; font-size: 1.45rem; line-height: 1.2; margin: .45rem 0 .55rem; color: var(--ink);
+      }
+      .svc p { margin: 0; color: var(--ink-soft); font-size: .98rem; line-height: 1.6; }
+      .svc.feature {
+        grid-column: span 3; background: var(--blush-soft); border-color: var(--blush);
+        display: grid; grid-template-columns: auto 1fr auto; gap: 1.6rem; align-items: center;
+      }
+      .svc.feature .price { text-align: right; }
+      .svc.feature .price .amt { font-family: var(--serif); font-size: 2.4rem; font-weight: 600; color: var(--gold-deep); line-height: 1; }
+      .svc.feature .price .per { font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-soft); }
+      .more-note { text-align: center; font-family: var(--serif); font-style: italic; font-size: 1.3rem; color: var(--gold-deep); margin: 2.2rem 0 0; }
+      .vendor-note {
+        margin: 2.4rem auto 0; max-width: 760px; text-align: center;
+        border: 1px solid var(--blush); background: var(--blush-soft); border-radius: 6px;
+        padding: 2rem 1.8rem 1.9rem;
+      }
+      .vendor-note .over { color: var(--gold); letter-spacing: .32em; text-transform: uppercase; font-size: .76rem; font-weight: 500; margin: 0 0 .5rem; }
+      .vendor-note h3 { font-family: var(--serif); font-weight: 600; font-size: 1.7rem; line-height: 1.15; margin: 0 0 .6rem; color: var(--ink); }
+      .vendor-note p { color: var(--ink-soft); margin: 0 auto 1.3rem; max-width: 600px; font-size: .98rem; line-height: 1.6; }
+
+      /* ---------- Gallery ---------- */
+      .gal { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+      .gal figure { margin: 0; position: relative; overflow: hidden; border-radius: 4px; }
+      .gal img { width: 100%; height: 100%; object-fit: cover; aspect-ratio: 3 / 3.4; }
+      .gal figure.wide { grid-column: span 2; }
+      .gal figure.wide img { aspect-ratio: 6.1 / 3.4; }
+      .gal figcaption {
+        position: absolute; left: 0; right: 0; bottom: 0; padding: 1.6rem 1rem .8rem;
+        background: linear-gradient(to top, rgba(28,22,14,.62), rgba(28,22,14,0));
+        color: #fff; font-family: var(--serif); font-style: italic; font-size: 1.08rem;
+      }
+      .gal figure.featured {
+        grid-column: 1 / -1; overflow: visible; background: var(--blush-soft);
+        border: 1px solid var(--line); border-radius: 6px; padding: 1.8rem 1.4rem 1.6rem;
+        display: grid; justify-items: center;
+      }
+      .gal figure.featured img {
+        width: min(540px, 100%); height: auto; aspect-ratio: auto; object-fit: contain;
+        border-radius: 2px; box-shadow: 0 10px 28px rgba(51,48,43,.18);
+      }
+      .gal figure.featured figcaption {
+        position: static; background: none; color: var(--ink);
+        padding: 1.1rem 0 0; text-align: center; font-size: 1.2rem; max-width: 660px;
+      }
+
+      /* ---------- About ---------- */
+      .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; }
+      .about-grid img { border-radius: 4px; aspect-ratio: 4 / 3.4; object-fit: cover; width: 100%; }
+      .about-copy .over { color: var(--gold); letter-spacing: .32em; text-transform: uppercase; font-size: .76rem; font-weight: 500; margin: 0 0 .5rem; }
+      .about-copy h2 { font-family: var(--serif); font-weight: 500; font-size: clamp(2rem, 4vw, 2.8rem); line-height: 1.12; margin: 0 0 1rem; }
+      .about-copy p { color: var(--ink-soft); margin: 0 0 1rem; }
+      .about-copy p strong { color: var(--ink); font-weight: 500; }
+
+      /* ---------- Inquiry form ---------- */
+      .plan { background: var(--blush-soft); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); margin-top: 4.5rem; padding: 4.5rem 0 4.8rem; }
+      form.inq { max-width: 860px; margin: 0 auto; background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 2.4rem; }
+      .frow { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; margin-bottom: 1.2rem; }
+      .field label { display: block; font-size: .8rem; letter-spacing: .16em; text-transform: uppercase; font-weight: 500; color: var(--ink); margin-bottom: .4rem; }
+      .field input, .field select, .field textarea {
+        width: 100%; border: 1px solid var(--line); border-radius: 4px; background: #fff;
+        font-family: var(--sans); font-size: 1rem; font-weight: 300; color: var(--ink); padding: .65rem .8rem;
+      }
+      .field textarea { min-height: 7rem; resize: vertical; }
+      .field input:focus, .field select:focus, .field textarea:focus { outline: 2px solid var(--blush); border-color: var(--gold); }
+      .full { margin-bottom: 1.2rem; }
+      form.inq .btn { border: none; cursor: pointer; width: 100%; font-family: var(--sans); }
+      .form-note { text-align: center; color: var(--ink-soft); font-size: .92rem; margin: 1rem 0 0; }
+      .form-note a { font-weight: 400; }
+
+      /* ---------- Owners ---------- */
+      .owners { padding-bottom: 4.5rem; }
+      .owner-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.3rem; max-width: 860px; margin: 0 auto; }
+      .owner-card {
+        border: 1px solid var(--line); border-radius: 6px; background: #fff;
+        padding: 2.2rem 1.8rem 1.9rem; text-align: center;
+      }
+      .owner-card .monogram {
+        width: 76px; height: 76px; margin: 0 auto 1.1rem; border-radius: 50%;
+        border: 1px solid var(--blush); background: var(--blush-soft);
+        display: flex; align-items: center; justify-content: center;
+        font-family: var(--serif); font-size: 1.7rem; font-weight: 600; color: var(--gold-deep); letter-spacing: .04em;
+      }
+      .owner-card h3 { font-family: var(--serif); font-weight: 600; font-size: 1.65rem; line-height: 1.15; margin: 0 0 .3rem; color: var(--ink); }
+      .owner-card .role {
+        font-size: .78rem; letter-spacing: .22em; text-transform: uppercase; font-weight: 500; color: var(--gold); margin: 0 0 .9rem;
+      }
+      .owner-card p { margin: 0; color: var(--ink-soft); font-size: .98rem; line-height: 1.6; }
+      .owners-note {
+        text-align: center; font-family: var(--serif); font-style: italic; font-size: 1.25rem;
+        color: var(--gold-deep); max-width: 680px; margin: 2rem auto 0; line-height: 1.5;
+      }
+
+      /* ---------- Footer ---------- */
+      footer { padding: 3.2rem 1.25rem 2.6rem; text-align: center; }
+      footer .fname { font-family: var(--serif); font-size: 1.9rem; font-weight: 600; }
+      footer .fname em { color: var(--gold); }
+      footer p { color: var(--ink-soft); margin: .5rem 0 0; font-size: .98rem; }
+      footer .fline { margin-top: 1.4rem; padding-top: 1.4rem; border-top: 1px solid var(--line); font-size: .9rem; letter-spacing: .06em; }
+      footer a { font-weight: 400; }
+
+      @media (max-width: 900px) {
+        .svc-grid { grid-template-columns: repeat(2, 1fr); }
+        .svc.feature { grid-column: span 2; grid-template-columns: 1fr; text-align: left; }
+        .svc.feature .price { text-align: left; }
+        .gal { grid-template-columns: repeat(2, 1fr); }
+        .gal figure.wide { grid-column: span 2; }
+        .about-grid { grid-template-columns: 1fr; gap: 1.6rem; }
+        .owner-grid { grid-template-columns: 1fr 1fr; }
+      }
+      @media (max-width: 600px) {
+        .svc-grid { grid-template-columns: 1fr; }
+        .svc.feature { grid-column: span 1; }
+        .duo { grid-template-columns: 1fr; }
+        .owner-grid { grid-template-columns: 1fr; }
+        .frow { grid-template-columns: 1fr; }
+        form.inq { padding: 1.6rem 1.2rem; }
+        .header-in { justify-content: center; text-align: center; }
+        nav { justify-content: center; }
+        section { padding-top: 3.4rem; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+      }
+    </style>
+  </head>
+  <body id="home">
+
+    <header>
+      <div class="header-in">
+        <a class="brand" href="#home">
+          <img class="mark" src="assets/logo-mark.png" alt="" />
+          <span>
+            <span class="name">Hitched in <em>Harmony</em><sup>™</sup></span>
+            <span class="sub">Wedding &amp; Event Services</span>
+          </span>
+        </a>
+        <nav aria-label="Main">
+          <a href="#home">Home</a>
+          <a href="#services">Services</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#about">About</a>
+          <a href="assets/vendor-application.pdf" download="Hitched-in-Harmony-Vendor-Application.pdf">Vendor Application</a>
+          <a class="cta" href="#plan">Plan Your Day</a>
+        </nav>
+      </div>
+    </header>
+
+    <div class="hero">
+      <img src="assets/hero-rings.jpg" alt="Close-up of the bride's and groom's hands together, showing their wedding rings" />
+      <div class="hero-veil">
+        <div class="hero-text">
+          <p class="over">Fredericksburg, Virginia</p>
+          <h1>Your day, in perfect <em>harmony.</em></h1>
+          <p>Planning, photography, catering, music and every detail in between — one team, one timeline, one beautiful day.</p>
+          <a class="btn btn-gold" href="#plan">Plan Your Day</a>
+        </div>
+      </div>
+    </div>
+
+    <main>
+      <section class="intro wrap">
+        <p class="lede">A wedding runs like a great performance — every cue called, every player in place, every moment <em>on tempo</em>. Hitched in Harmony brings that discipline, and a whole lot of heart, to your celebration.</p>
+        <p class="sub">From the first consultation to the sparkler send-off, our planners, photographers, chefs, musicians and coordinators work as a single team — so all you have to do is be present for the best day of your life.</p>
+
+        <div class="duo">
+          <figure class="shot">
+            <img src="assets/groom-hand.jpg" alt="Close-up of the groom's hand, wedding band on his finger, resting gently on the bride's lace gown at her waist" />
+            <figcaption>The groom's hand on the bride's — the quiet moment before the music starts.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="assets/pasture-swing.jpg" alt="A great oak tree in a sunny pasture with a wooden swing hanging from one of its branches" />
+            <figcaption>Virginia pasture light, an old oak, and a swing — some venues write their own poetry.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="services" class="wrap">
+        <div class="sec-head">
+          <p class="over">What We Do</p>
+          <h2>Every service your day could need</h2>
+          <p>Book one service or hand us the whole production. Either way, you get one point of contact and a team that already knows how to work together.</p>
+          <div class="rule"><span>◆</span></div>
+        </div>
+
+        <div class="svc-grid">
+          <article class="svc"><div class="num">No. 1</div><h3>Wedding Planning</h3><p>Full-service planning from the first consultation to the final farewell: budget building, design direction, vendor team assembly, and a master timeline that keeps the whole production on cue.</p></article>
+          <article class="svc"><div class="num">No. 2</div><h3>Photography Services</h3><p>Professional wedding photography with a cinematic eye: engagement sessions, full-day coverage, and heirloom albums that hold the day exactly as it felt.</p></article>
+          <article class="svc"><div class="num">No. 3</div><h3>Catering</h3><p>Full-service catering coordination, from menu design and tastings to flawless reception service, with menus tailored to your tastes, traditions, and dietary needs.</p></article>
+          <article class="svc"><div class="num">No. 4</div><h3>Celebrity Chef Services</h3><p>Signature menus and live culinary experiences from guest celebrity chefs — a reception centerpiece your guests will talk about for years.</p></article>
+          <article class="svc"><div class="num">No. 5</div><h3>Officiant Services</h3><p>Licensed, experienced officiants who craft ceremonies that sound like you: traditional, contemporary, interfaith, bilingual, vow renewals, and elopements.</p></article>
+          <article class="svc"><div class="num">No. 6</div><h3>Event Coordinator</h3><p>Month-of and day-of coordination: rehearsal direction, vendor check-ins, and a calm professional running the show so you can be a guest at your own wedding.</p></article>
+          <article class="svc"><div class="num">No. 7</div><h3>Transportation Coordinator</h3><p>Guest shuttles, wedding-party transport, valet flow, and the getaway car — every arrival and departure timed, routed, and handled.</p></article>
+          <article class="svc"><div class="num">No. 8</div><h3>Vendor Relations</h3><p>One point of contact for your entire vendor team: sourcing, vetting, negotiation, contracts, and day-of communication handled for you.</p></article>
+          <article class="svc"><div class="num">No. 9</div><h3>Disc Jockey Services</h3><p>Professional wedding DJs and MCs who read the room, honor your must-play and do-not-play lists, and keep the dance floor full all night.</p></article>
+          <article class="svc"><div class="num">No. 10</div><h3>Sound &amp; Lighting</h3><p>Concert-grade sound and event lighting: ceremony audio, reception sound, uplighting, monograms, and dance-floor lighting that transforms the room.</p></article>
+          <article class="svc"><div class="num">No. 11</div><h3>Location Logistics</h3><p>Venue scouting, site plans, permits, power and load-in planning, guest flow, and rain plans — the invisible work that makes the day feel effortless.</p></article>
+          <article class="svc"><div class="num">No. 12</div><h3>Photo Booth</h3><p>Modern photo booths with instant prints and digital galleries, custom backdrops, and a guest-book station your guests will love.</p></article>
+          <article class="svc"><div class="num">No. 13</div><h3>Live Entertainment</h3><p>Live bands, ceremony musicians, string ensembles, and solo performers — real music, performed live, for every part of the day.</p></article>
+          <article class="svc"><div class="num">No. 14</div><h3>Videography &amp; Cinematography</h3><p>Highlight films, full ceremony and reception films, and drone coverage, edited into a movie of your day.</p></article>
+          <article class="svc"><div class="num">No. 15</div><h3>Floral Design &amp; Décor</h3><p>Bouquets, ceremony installations, and reception styling designed as one story, with seasonal flowers and full setup and strike handled.</p></article>
+          <article class="svc"><div class="num">No. 16</div><h3>Cake &amp; Dessert Services</h3><p>Custom wedding cakes and dessert displays from partner bakers, designed to your theme and delivered and staged on time.</p></article>
+          <article class="svc"><div class="num">No. 17</div><h3>Bar &amp; Beverage Service</h3><p>Licensed, insured bartending: signature cocktails, wine and beer service, champagne toasts, and coffee bars.</p></article>
+          <article class="svc"><div class="num">No. 18</div><h3>Rentals &amp; Styling</h3><p>Tables, chairs, linens, lounge furniture, tents, and décor rentals, styled and placed by our team.</p></article>
+          <article class="svc"><div class="num">No. 19</div><h3>Hair, Makeup &amp; Bridal Styling</h3><p>On-site beauty teams for the wedding party, with trials scheduled ahead so the morning of the day runs calm and on time.</p></article>
+          <article class="svc"><div class="num">No. 20</div><h3>Invitations &amp; Stationery</h3><p>Save-the-dates, invitation suites, programs, menus, and day-of signage with one consistent design language.</p></article>
+          <article class="svc"><div class="num">No. 21</div><h3>Pre-Wedding Events</h3><p>Engagement parties, bridal showers, and rehearsal dinners planned with the same care as the wedding day itself.</p></article>
+
+          <article class="svc feature">
+            <div>
+              <div class="num">No. 22</div>
+              <h3>Planner Training Classes</h3>
+              <p>Our three-day Wedding Planning &amp; Event Planning Class, taught by Canales Music Management Group and facilitated by owners Robert and Lynn Rodriguez: become your own boss, with a workbook, hands-on practicum, and a certificate of completion.</p>
+            </div>
+            <div></div>
+            <div class="price">
+              <div class="amt">$200</div>
+              <div class="per">per student · payable at registration</div>
+            </div>
+          </article>
+        </div>
+
+        <p class="more-note">…and much more — if your day needs it, ask. Chances are we already do it.</p>
+
+        <div class="vendor-note">
+          <p class="over">For Vendors</p>
+          <h3>Join our vendor network</h3>
+          <p>Are you a wedding vendor who shares our standard for beautiful, on-time, on-tempo celebrations? Download our fillable Vendor Application &amp; Service Vetting Form, complete it, and return it to us — it's the first step in our background and service review for trusted partners.</p>
+          <a class="btn btn-gold" href="assets/vendor-application.pdf" download="Hitched-in-Harmony-Vendor-Application.pdf">Download Vendor Application (PDF)</a>
+        </div>
+      </section>
+
+      <section id="gallery" class="wrap">
+        <div class="sec-head">
+          <p class="over">Gallery</p>
+          <h2>Moments in harmony</h2>
+          <p>Cinematic, unscripted, and full of the people you love — this is what the day actually feels like.</p>
+          <div class="rule"><span>◆</span></div>
+        </div>
+
+        <div class="gal">
+          <figure class="featured">
+            <img src="assets/dylan-gabby-framed.jpg" alt="Framed wedding photograph of a bride and groom celebrating beneath a great oak tree — the bride in a flowing white gown with her arms raised in joy, the groom beside her — set in an ornate black frame" />
+          </figure>
+          <figure class="wide">
+            <img src="assets/guests-laughing.jpg" alt="Wedding guests seated around a reception table, laughing together during the speeches" />
+            <figcaption>The table where nobody wanted the night to end</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/ceremony-aisle.jpg" alt="Outdoor ceremony aisle lined with white chairs draped in fabric and small floral arrangements" />
+            <figcaption>An aisle dressed and waiting</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/reception-table.jpg" alt="Reception table styled with pastel floral centerpieces, glassware and place settings" />
+            <figcaption>Reception styling, course by course</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/first-dance.jpg" alt="The groom dipping the bride during their first dance as confetti falls and guests watch" />
+            <figcaption>The first dance, dipped in confetti</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/catering.jpg" alt="A tiered white wedding cake decorated with blush roses, set before a reception buffet" />
+            <figcaption>Cake, buffet, and everything between</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/guests-toast.jpg" alt="Guests at the head table smiling and raising their glasses during a wedding toast" />
+            <figcaption>Toasts that land just right</figcaption>
+          </figure>
+          <figure class="wide">
+            <img src="assets/pasture-swing.jpg" alt="A great oak tree in a sunny pasture with a wooden swing hanging from one of its branches" />
+            <figcaption>Under the old oak, before the guests arrive</figcaption>
+          </figure>
+          <figure class="wide">
+            <img src="assets/sparkler-sendoff.jpg" alt="The bride and groom walking through a tunnel of guests holding sparklers at night, both raising sparklers of their own" />
+            <figcaption>The sparkler send-off</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="about" class="wrap">
+        <div class="about-grid">
+          <img src="assets/couple-portrait.jpg" alt="A bride holding a bouquet of blush and cream roses, smiling with the groom in the sunshine" />
+          <div class="about-copy">
+            <p class="over">About Us</p>
+            <h2>One team for the whole day</h2>
+            <p>Hitched in Harmony is the wedding &amp; event services brand of <strong>Canales Music Management Group</strong> — a Fredericksburg, Virginia company built on live events, professional production, and artists who show up prepared.</p>
+            <p>That background is our advantage. A wedding is a production: cues, timing, sound, light, food, transport, and a hundred small decisions that have to land in the right order. Because our planners, coordinators, DJs, chefs, photographers and production crew all come from one house, nothing gets lost between vendors — <strong>one team, one timeline, one point of contact</strong> from your first consultation to your final farewell.</p>
+            <p>And if you'd rather learn to run the show yourself, our three-day Wedding Planning &amp; Event Planning Class — facilitated by owners Robert and Lynn Rodriguez — will teach you how: workbook, hands-on practicum, and certificate of completion included.</p>
+            <a class="btn btn-outline" href="#plan">Start Planning With Us</a>
+          </div>
+        </div>
+      </section>
+
+      <div id="plan" class="plan">
+        <div class="wrap">
+          <div class="sec-head">
+            <p class="over">Contact</p>
+            <h2>Plan Your Day</h2>
+            <p>Tell us a little about your celebration and we'll write back with next steps, availability, and a time to talk it all through.</p>
+            <div class="rule"><span>◆</span></div>
+          </div>
+
+          <form class="inq" id="inquiryForm">
+            <div class="frow">
+              <div class="field">
+                <label for="f-names">Your names</label>
+                <input id="f-names" name="names" type="text" autocomplete="name" placeholder="e.g. Jordan &amp; Taylor" />
+              </div>
+              <div class="field">
+                <label for="f-email">Email</label>
+                <input id="f-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" />
+              </div>
+            </div>
+            <div class="frow">
+              <div class="field">
+                <label for="f-date">Wedding date</label>
+                <input id="f-date" name="date" type="date" />
+              </div>
+              <div class="field">
+                <label for="f-venue">Venue / City</label>
+                <input id="f-venue" name="venue" type="text" placeholder="Venue name, or city if you're still looking" />
+              </div>
+            </div>
+            <div class="field full">
+              <label for="f-service">Services you're interested in</label>
+              <select id="f-service" name="service">
+                <option value="">Choose one to start — we can talk through the rest</option>
+                <option>Wedding Planning</option>
+                <option>Photography Services</option>
+                <option>Catering</option>
+                <option>Celebrity Chef Services</option>
+                <option>Officiant Services</option>
+                <option>Event Coordinator</option>
+                <option>Transportation Coordinator</option>
+                <option>Vendor Relations</option>
+                <option>Disc Jockey Services</option>
+                <option>Sound &amp; Lighting</option>
+                <option>Location Logistics</option>
+                <option>Photo Booth</option>
+                <option>Live Entertainment</option>
+                <option>Videography &amp; Cinematography</option>
+                <option>Floral Design &amp; Décor</option>
+                <option>Cake &amp; Dessert Services</option>
+                <option>Bar &amp; Beverage Service</option>
+                <option>Rentals &amp; Styling</option>
+                <option>Hair, Makeup &amp; Bridal Styling</option>
+                <option>Invitations &amp; Stationery</option>
+                <option>Pre-Wedding Events</option>
+                <option>Planner Training Classes</option>
+                <option>The whole production — everything</option>
+              </select>
+            </div>
+            <div class="field full">
+              <label for="f-msg">Tell us about your day</label>
+              <textarea id="f-msg" name="message" placeholder="Guest count, style, must-haves, questions — anything that helps us picture it."></textarea>
+            </div>
+            <button class="btn btn-gold" type="submit">Send Inquiry</button>
+            <p class="form-note">This opens your email app with your inquiry addressed to us — or write any time at <a href="mailto:canalesmusicmanagementgroup@gmail.com">canalesmusicmanagementgroup@gmail.com</a>.</p>
+          </form>
+        </div>
+      </div>
+
+      <section id="owners" class="owners wrap">
+        <div class="sec-head">
+          <p class="over">Owners &amp; Training Facilitators</p>
+          <h2>Meet the owners</h2>
+          <p>Hitched in Harmony is owned and led by Robert and Lynn Rodriguez — the same husband-and-wife team behind Canales Music Management Group. They oversee every celebration personally, and they facilitate our Planner Training Classes.</p>
+          <div class="rule"><span>◆</span></div>
+        </div>
+
+        <div class="owner-grid">
+          <article class="owner-card">
+            <div class="monogram" aria-hidden="true">RR</div>
+            <h3>Robert Rodriguez</h3>
+            <p class="role">Owner · Training Facilitator</p>
+            <p>Owner of Hitched in Harmony and founder of Canales Music Management Group. Robert brings a career in live events, music and production to every wedding — and co-facilitates the three-day Wedding Planning &amp; Event Planning Class.</p>
+          </article>
+          <article class="owner-card">
+            <div class="monogram" aria-hidden="true">LR</div>
+            <h3>Lynn Rodriguez</h3>
+            <p class="role">Owner · Training Facilitator</p>
+            <p>Co-owner of Hitched in Harmony and Robert's partner in Canales Music Management Group, leading marketing, design and client care. Lynn co-facilitates the Planner Training Classes alongside Robert.</p>
+          </article>
+        </div>
+
+        <p class="owners-note">Planning a wedding, or learning to plan them? You'll be working directly with Robert and Lynn from the first conversation on.</p>
+      </section>
+    </main>
+
+    <footer>
+      <img src="assets/logo-full.png" alt="Hitched in Harmony™ — Wedding & Event Services logo: two interlocked gold rings with a treble clef and musical staff" style="width:min(340px,80vw);margin:0 auto 1rem;" />
+      <p>Wedding &amp; event services · Fredericksburg, Virginia</p>
+      <p><a href="mailto:canalesmusicmanagementgroup@gmail.com">canalesmusicmanagementgroup@gmail.com</a></p>
+      <p class="fline">Hitched in Harmony — a Canales Music Management Group brand. Owned by Robert and Lynn Rodriguez.</p>
+    </footer>
+
+    <script>
+      document.getElementById('inquiryForm').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var v = function (id) { return document.getElementById(id).value.trim(); };
+        var lines = [
+          'Names: ' + v('f-names'),
+          'Email: ' + v('f-email'),
+          'Wedding date: ' + v('f-date'),
+          'Venue / City: ' + v('f-venue'),
+          'Service of interest: ' + v('f-service'),
+          '',
+          v('f-msg')
+        ];
+        var subject = 'Wedding inquiry — ' + (v('f-names') || 'Hitched in Harmony');
+        window.location.href = 'mailto:canalesmusicmanagementgroup@gmail.com'
+          + '?subject=' + encodeURIComponent(subject)
+          + '&body=' + encodeURIComponent(lines.join('\n'));
+      });
+    </script>
+  </body>
+</html>
